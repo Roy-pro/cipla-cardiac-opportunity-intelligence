@@ -1,0 +1,89 @@
+DATASET AUDIT
+============================================================
+
+File: data\Data Set_Ascend Season 4_2026.xlsx
+Rows: 7452
+Columns: 36
+
+SHEETS
+------------------------------------------------------------
+Glossary
+Cardiac
+
+COLUMNS
+------------------------------------------------------------
+0: KEY(MS+SG+FINAL NFC)
+1: Plain/Combination
+2: MOLECULE_DESC
+3: STRENGTH (ONLY 1 MOL.)
+4: PACK VOLUME
+5: PACK_DESC
+6: BRANDS
+7: MANUFACT. DESC
+8: COMPANY
+9: COMPANY CLUSTER
+10: COMPANY DIVISION
+11: COMPANY SUB DIVISION
+12: COMPANY India Business Prescription 
+13: INDIAN_MNC
+14: SUBGROUP
+15: GROUP
+16: SUPERGROUP
+17: ACUTE_CHRONIC
+18: FINAL NFC
+19: CARDIAC SEGMENT
+20: CARDIAC SUB SEGMENTS
+21: MAT FEB'24
+22: MAT FEB'25
+23: MAT FEB'26
+24: Sales 'DEC'25
+25: Sales 'JAN'26
+26: Sales 'FEB'26
+27: MAT CP FEB'24
+28: MAT CP FEB'25
+29: MAT CP FEB'26
+30: QTY MAT FEB'24
+31: QTY MAT FEB'25
+32: QTY MAT FEB'26
+33: PR_DEC'25
+34: PR_JAN'26
+35: PR_FEB'26
+
+MISSING VALUES
+------------------------------------------------------------
+COMPANY India Business Prescription     20
+KEY(MS+SG+FINAL NFC)                     0
+MOLECULE_DESC                            0
+Plain/Combination                        0
+STRENGTH (ONLY 1 MOL.)                   0
+PACK VOLUME                              0
+BRANDS                                   0
+PACK_DESC                                0
+COMPANY                                  0
+COMPANY CLUSTER                          0
+COMPANY DIVISION                         0
+MANUFACT. DESC                           0
+COMPANY SUB DIVISION                     0
+INDIAN_MNC                               0
+SUBGROUP                                 0
+GROUP                                    0
+SUPERGROUP                               0
+ACUTE_CHRONIC                            0
+FINAL NFC                                0
+CARDIAC SEGMENT                          0
+CARDIAC SUB SEGMENTS                     0
+MAT FEB'24                               0
+MAT FEB'25                               0
+MAT FEB'26                               0
+Sales 'DEC'25                            0
+Sales 'JAN'26                            0
+Sales 'FEB'26                            0
+MAT CP FEB'24                            0
+MAT CP FEB'25                            0
+MAT CP FEB'26                            0
+QTY MAT FEB'24                           0
+QTY MAT FEB'25                           0
+QTY MAT FEB'26                           0
+PR_DEC'25                                0
+PR_JAN'26                                0
+PR_FEB'26                                0
